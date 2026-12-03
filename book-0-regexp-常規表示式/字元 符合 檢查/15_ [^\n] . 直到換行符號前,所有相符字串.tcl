@@ -17,7 +17,7 @@ regexp -all -inline -- {WIFI ,2412 MHz[^\n]+} $infile
 3, +  -->
 
 
-## Smaple Texy
+## Sample Texy
 Satrt Time, 2024/09/05 13:52:28,,,,,,,,
 Title,ATC_CONNECT_TESTER,ATC_INSERT_DUT,ATC_INITIALIZE_DUT,ATC_INITIALIZE_DUT,,,,,
 Condition,RF1B 192.168.100.254 RF1B ,WIFI MT7986AP.dll ,WIFI ,WIFI ,,,,,
