@@ -1,5 +1,5 @@
 
-
+regexp {PASS} $get_info
 
 
 
