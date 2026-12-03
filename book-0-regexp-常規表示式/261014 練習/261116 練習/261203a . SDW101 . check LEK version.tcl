@@ -1,6 +1,12 @@
 
-regexp {PASS} $get_info
+regexp {FAIL} $get_info
+輸出: 1
 
+regexp -all {FAIL} $get_info
+輸出: 1
+
+regexp -all -inline {FAIL} $get_info
+輸出: FAIL
 
 
 ;# ==========================================
@@ -63,7 +69,7 @@ root@localhost:~# acc_check_lek_version.py
 [DIAG][12/02 17:09:46] -----------------------------
 [DIAG][12/02 17:09:46] 
 [DIAG][12/02 17:09:46] [NIC 7]
-[DIAG][12/02 17:09:46] (PASS)
+[DIAG][12/02 17:09:46] (FAIL)
 [DIAG][12/02 17:09:46] NIC id: 800009F9 FW: DATE:2-5-12 REV:27.210 NVM: 1.63
 [DIAG][12/02 17:09:46] -----------------------------
 [DIAG][12/02 17:09:46] |   |   |   | O |   |   |USB|
@@ -117,5 +123,4 @@ root@localhost:~# acc_check_lek_version.py
 [DIAG][12/02 17:09:49] -----------------------------
 [DIAG][12/02 17:09:49] 
 root@localhost:~# 
-
 }
