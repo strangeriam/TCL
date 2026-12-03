@@ -22,7 +22,6 @@ foreach line [regexp -all -inline $pattern1 $get_info] {
 }
 
 ;# ===========================================================
-
 set get_info {
 root@localhost:~# eeupdate64e
 Connection to QV driver failed - please reinstall it!
