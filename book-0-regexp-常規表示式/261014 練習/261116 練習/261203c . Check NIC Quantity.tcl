@@ -21,6 +21,20 @@ foreach line [regexp -all -inline $pattern1 $get_info] {
 	incr port
 }
 
+輸出:
+PASS --> 1 :  1   2  00  00   8086-1533    Intel(R) I210 Gigabit Network Connection
+PASS --> 2 :  2   3  00  00   8086-1533    Intel(R) I210 Gigabit Network Connection
+PASS --> 3 :  3   4  00  00   8086-1533    Intel(R) I210 Gigabit Network Connection
+PASS --> 4 :  4   5  00  00   8086-1533    Intel(R) I210 Gigabit Network Connection
+PASS --> 5 :  5   6  00  00   8086-1521    Intel(R) I350 Gigabit Network Connection
+PASS --> 6 :  6   6  00  01   8086-1521    Intel(R) I350 Gigabit Network Connection
+PASS --> 7 :  7   6  00  02   8086-1521    Intel(R) I350 Gigabit Network Connection
+PASS --> 8 :  8   6  00  03   8086-1521    Intel(R) I350 Gigabit Network Connection
+PASS --> 9 :  9  10  00  00   8086-15C4    Intel(R) Ethernet Connection X553 10 GbE SFP+
+PASS --> 10 :  10  10  00  01   8086-15C4    Intel(R) Ethernet Connection X553 10 GbE SFP+
+PASS --> 11 :  11  11  00  00   8086-15C4    Intel(R) Ethernet Connection X553 10 GbE SFP+
+PASS --> 12 :  12  11  00  01   8086-15C4    Intel(R) Ethernet Connection X553 10 GbE SFP+
+
 ;# ===========================================================
 set get_info {
 root@localhost:~# eeupdate64e
