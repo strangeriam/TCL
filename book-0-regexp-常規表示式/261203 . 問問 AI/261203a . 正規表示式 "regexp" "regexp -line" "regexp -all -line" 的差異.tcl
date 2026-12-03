@@ -31,6 +31,28 @@ regexp {^(\w+)} $text m
 regexp -line {^(\w+) (\d)$} $text m a b
 # 回傳 1,m = "apple 1", a = apple, b = 1
 
+
+再簡單解釋
+
+簡單說,差別在兩件事:把文字當一行還是多行,以及找一次還是找全部。
+
+regexp:把整段文字當成一行,只找第一個匹配。^ 是整段文字的開頭,$ 是整段文字的結尾。
+regexp -line:把每一行分開看,^ 和 $ 變成每一行的開頭和結尾。仍然只找第一個匹配。
+regexp -all -line:每一行分開看,而且找出全部匹配。回傳值是匹配的次數。
+
+範例文字有三行:
+apple 1
+banana 2
+cherry 3
+用 {^(\w+) (\d)$} 比對:
+
+regexp:回傳 0,因為整段文字的開頭不是單一的「單字 數字」。
+regexp -line:回傳 1,只找到 apple 1。
+regexp -all -line:回傳 3,三行都匹配。
+要拿到全部匹配的內容,加上 -inline:
+
+regexp -all -line -inline {^(\w+) (\d)$} $text
+
 # 3. -all -line:每一行都比對
 regexp -all -line {^(\w+) (\d)$} $text m a b
 # 回傳 3(匹配次數)
