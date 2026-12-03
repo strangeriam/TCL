@@ -1,4 +1,5 @@
 
+regexp -all {\d  } $get_info
 
 
 
