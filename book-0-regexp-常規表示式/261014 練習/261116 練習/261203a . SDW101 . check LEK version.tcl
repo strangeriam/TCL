@@ -3,7 +3,7 @@
 
 
 
-
+;# ==========================================
 set get_info {
 root@localhost:~# acc_check_lek_version.py
 [DIAG][12/02 17:09:42] ==Start LEK test==
