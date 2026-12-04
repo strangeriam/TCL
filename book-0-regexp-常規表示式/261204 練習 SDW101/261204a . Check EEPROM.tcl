@@ -1,7 +1,7 @@
 set listitem [list Model SN "PCBA VER"]
 set listvalue [list "SAF51015I-0318-WL" "EC1840000753" "R01"]
 
-foreach item $listvalue value $listvalue {
+foreach item $listitem value $listvalue {
 		if {![regexp "\(PASS\) ${item}: $value" $get_info]} {
 			  puts "Check \"$item . $value\" ,FAIL"
 		} else {
