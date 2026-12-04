@@ -1,9 +1,17 @@
+set listitem [list Model SN "PCBA VER"]
+set listvalue [list "SAF51015I-0318-WL" "EC1840000753" "R01"]
 
-
-
+foreach item $listvalue value $listvalue {
+		if {![regexp "\(PASS\) ${item}: $value"] $get_info} {
+			  puts "Check \"$item . $value\" ,FAIL"
+		} else {
+			  puts "Check \"$item . $value\" ,PASS"
+		}
+}
 
 
 ;# ==================================================
+set get_info {
 root@localhost:~# acc_flash_hw_info.py
 [DIAG][12/03 17:24:45] ==Flash HW info==
 [DIAG][12/03 17:24:45] [FLASH MODEL]
@@ -28,3 +36,4 @@ R01
 [DIAG][12/03 17:25:26] (PASS) PCBA VER: R01
 
 root@localhost:~# 
+}
