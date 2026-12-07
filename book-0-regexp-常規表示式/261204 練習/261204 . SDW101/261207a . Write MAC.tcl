@@ -4,7 +4,6 @@
 
 ;# ==========================================================
 set get_info {
-
 root@localhost:~# acc_flash_mac.py
 [DIAG][12/06 18:45:57] ===Start to flash MAC===
 [DIAG][12/06 18:45:57] Input the base MAC address with hex format (Ex. 00 11 22 33 44 ff):
