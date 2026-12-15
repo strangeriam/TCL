@@ -1,4 +1,8 @@
 
+set listitem [list enp10s0f0 enp10s0f1 enp11s0f0 enp11s0f1 enp2s0 enp3s0 enp4s0 enp5s0 enp6s0f0 enp6s0f1 enp6s0f2 enp6s0f3]
+
+
+regexp ""
 
 
 
