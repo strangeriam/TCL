@@ -4,7 +4,7 @@ set listitem [list enp10s0f0 enp10s0f1 enp11s0f0 enp11s0f1 enp2s0 enp3s0 enp4s0 
 set item enp10s0f0
 set port 1
 
-set pattern "$port \|$item.+\|\d"
+set pattern "$port \|$item.+\|8086-\d"
 
 regexp -all -inline "$pattern" $get_info
 
