@@ -1,9 +1,19 @@
 
 set listitem [list enp10s0f0 enp10s0f1 enp11s0f0 enp11s0f1 enp2s0 enp3s0 enp4s0 enp5s0 enp6s0f0 enp6s0f1 enp6s0f2 enp6s0f3]
 
+set item enp10s0f0
+set port 1
 
-regexp ""
+set pattern "$port \|$item.+\|\d"
 
+regexp -all -inline "$pattern" $get_info
+
+set port 1
+foreach item $listitem {
+		set pattern ""
+
+		incr port
+}
 
 
 ;# ==========================================================
