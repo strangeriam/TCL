@@ -1,6 +1,24 @@
+;# (PASS) ['F8', '8E', 'A1', 'CE', 'B8', '00'] is flashed to NIC1 successfully
 
+regexp -all -inline "\\(PASS\\) \\\['F8', '8E', 'A1', 'CE', 'B8', '00'\\] is flashed to NIC1 successfully" $get_info
+輸出: {(PASS) ['F8', '8E', 'A1', 'CE', 'B8', '00'] is flashed to NIC1 successfully}
 
+regexp "\\(PASS\\) \\\['F8', '8E', 'A1', 'CE', 'B8', '00'\\] is flashed to NIC1 successfully" $get_info
+輸出: 1
 
+set pattern "\\(PASS\\) \\\['F8', '8E', 'A1', 'CE', 'B8', '00'\\] is flashed to NIC1 successfully"
+regexp -all -inline $pattern $get_info
+輸出: {(PASS) ['F8', '8E', 'A1', 'CE', 'B8', '00'] is flashed to NIC1 successfully}
+
+regexp $pattern $get_info
+輸出: 1
+;# ================================================
+set pattern "\\(PASS\\) \\\['F8', '8E', 'A1', 'CE', 'B8', '00'\\] is flashed to NIC1 successfully"
+if { [regexp $pattern $get_info] } {
+			puts "Check \"$pattern\" ,PASS"
+} else {
+			puts "Check \"$pattern\" ,FAIL"
+}
 
 ;# =====================================================
 set get_info {
