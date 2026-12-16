@@ -1,7 +1,7 @@
 
 
 
-
+;# =================================================================
 set get_info {
 root@localhost:~# test_voltage.py
  VCORE: 1.068      min  0.65V ~ max  1.24V   STANDARD: 1V or 0.7V
