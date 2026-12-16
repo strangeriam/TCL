@@ -1,5 +1,22 @@
 
+set listitem [list VCORE VDRAM "\\+12V" "\\+5" 3VSB VBAT]
 
+foreach item $listitem {
+   set RegExpLine "$item Test result: PASS"
+   if {[regexp $RegExpLine $get_info]} {
+        puts "Check \"$RegExpLine\" ,PASS"
+   } else {
+        puts "Check \"$RegExpLine\" ,FAIL"
+   }
+}
+
+輸出:
+Check "VCORE Test result: PASS" ,PASS
+Check "VDRAM Test result: PASS" ,PASS
+Check "\+12V Test result: PASS" ,PASS
+Check "\+5 Test result: PASS" ,PASS
+Check "3VSB Test result: PASS" ,PASS
+Check "VBAT Test result: PASS" ,PASS
 
 ;# =================================================================
 set get_info {
