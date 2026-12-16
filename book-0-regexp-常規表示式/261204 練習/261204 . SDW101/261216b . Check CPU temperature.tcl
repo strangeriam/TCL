@@ -1,5 +1,25 @@
 
+set listitem [list 0 2 4 6 8 10 12 14]
 
+foreach item $listitem {
+   set RegExpLine "Core\\s+$item Test result: PASS"
+   if {[regexp $RegExpLine $get_info]} {
+       set getLine [regexp -all -inline $RegExpLine $get_info]
+        puts "Check \"$getLine\" ,PASS"
+   } else {
+        puts "Check \"$getLine\" ,FAIL"
+   }
+}
+
+輸出:
+Check "{Core  0 Test result: PASS}" ,PASS
+Check "{Core  2 Test result: PASS}" ,PASS
+Check "{Core  4 Test result: PASS}" ,PASS
+Check "{Core  6 Test result: PASS}" ,PASS
+Check "{Core  8 Test result: PASS}" ,PASS
+Check "{Core 10 Test result: PASS}" ,PASS
+Check "{Core 12 Test result: PASS}" ,PASS
+Check "{Core 14 Test result: PASS}" ,PASS
 
 ;# ==============================================
 set get_info {
